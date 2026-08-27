@@ -87,7 +87,7 @@ $caminoHeroe = [
         </span>
     </div>
 
-    
+
     <div class="row g-4">
         <?php foreach ($caminoHeroe as $item): ?>
             <div class="col-lg-6">
@@ -119,4 +119,4 @@ $caminoHeroe = [
     </div>
 </div>
 
-<?php include 'footer.php'; ?>
+<?php include 'footer.php'; ?> 

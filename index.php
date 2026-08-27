@@ -143,5 +143,5 @@ $presentacionUrl = "https://docs.google.com/presentation/d/e/2PACX-1vX.../embed?
         <span class="badge bg-secondary p-2"><i class="fa-solid fa-microphone me-1 text-success"></i> ElevenLabs (Voz en Off)</span>
     </div>
 </div>
-
+ 
 <?php include 'footer.php'; ?>

@@ -151,4 +151,4 @@ $audiencia      = "Estudiantes universitarios, programadores y trabajadores noct
 
 </div>
 
-<?php include 'footer.php'; ?>
+<?php include 'footer.php'; ?> 

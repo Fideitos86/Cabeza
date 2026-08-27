@@ -66,7 +66,7 @@ include 'header.php';
                             <img src="img/pp5.jpeg" alt="Resultado Mejorado 2" class="img-fluid rounded mb-2 shadow" style="max-height: 120px; object-fit: cover;">
                             <span class="badge bg-success mt-1">Respeto del contexto histórico</span>
                         </div>
-                    </td>
+                    </td> 
                 </tr>
             </tbody>
         </table>
